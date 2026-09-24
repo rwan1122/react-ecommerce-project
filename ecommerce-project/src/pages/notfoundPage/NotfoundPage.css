@@ -1,0 +1,17 @@
+.not-found-container{
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.error-image{
+  width: 90px;
+}
+
+.not-found-txt{
+  color: rgb(65, 65, 65);
+  font-size: 20px;
+  margin-top: 20px;
+}
